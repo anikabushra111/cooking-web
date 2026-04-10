@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+    <h2 class="logo">Foodieland<span>.</span></h2>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="recipe-details.html">Recipes</a>
+        <a href="blog-list.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">About us</a>
+      </nav>
+
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#">t</a>
+        <a href="#">i</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="contact-page">
+
+    <section class="contact-section">
+      <div class="container">
+        <h1 class="contact-title">Contact us</h1>
+
+        <div class="contact-layout">
+          <div class="contact-image">
+            <img src="assets/newchef.jpg" alt="Chef">
+          </div>
+
+          <div class="contact-form-box">
+            <form class="contact-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name">NAME</label>
+                  <input type="text" id="name" placeholder="Enter your name...">
+                </div>
+
+                <div class="form-group">
+                  <label for="email">EMAIL ADDRESS</label>
+                  <input type="email" id="email" placeholder="Your email address...">
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">SUBJECT</label>
+                  <input type="text" id="subject" placeholder="Enter subject...">
+                </div>
+
+                <div class="form-group">
+                  <label for="enquiry">ENQUIRY TYPE</label>
+                  <select id="enquiry">
+                    <option>Advertising</option>
+                    <option>General Question</option>
+                    <option>Recipe Request</option>
+                    <option>Business</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="message">MESSAGES</label>
+                <textarea id="message" rows="8" placeholder="Enter your messages..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-black">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-box">
+        <img src="assets/decorative.png" alt="Decoration" class="decor-left">
+        <img src="assets/decorative2.png" alt="Decoration" class="decor-right">
+
+        <h2>Deliciousness to your inbox</h2>
+        <p>
+          Get simple recipes, food updates, and useful kitchen ideas delivered to your email.
+        </p>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address...">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="post-related-section">
+      <div class="container">
+        <h2 class="post-related-title">Check out the delicious recipe</h2>
+
+        <div class="related-grid">
+          <div class="related-card">
+            <img src="assets/bottom_recipe1.png" alt="Recipe 1">
+            <h3>Mixed Tropical Fruit Salad with Superfood Boosts</h3>
+            <p>30 Minutes | Healthy</p>
+          </div>
+
+          <div class="related-card">
+            <img src="assets/bottom_recipe2.png" alt="Recipe 2">
+            <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+            <p>30 Minutes | Western</p>
+          </div>
+
+          <div class="related-card">
+            <img src="assets/bottom_recipe3.png" alt="Recipe 3">
+            <h3>Healthy Japanese Fried Rice with Asparagus</h3>
+            <p>30 Minutes | Healthy</p>
+          </div>
+
+          <div class="related-card">
+            <img src="assets/bottom_recipe4.png" alt="Recipe 4">
+            <h3>Cauliflower Walnut Vegetarian Taco Meat</h3>
+            <p>30 Minutes | Eastern</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-left">
+      <h3 class="logo">Foodieland<span>.</span></h3>
+      <p>Simple recipes, tasty ideas, and everyday food inspiration for your kitchen.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="recipe-details.html">Recipes</a>
+      <a href="blog-list.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">About us</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <div></div>
+
+    <div class="social-icons">
+      <a href="#">f</a>
+      <a href="#">t</a>
+      <a href="#">i</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
